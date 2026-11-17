@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A3 Medicina Hospitalar e Ocupacional | Campina Grande – PB</title>
+  <meta name="description" content="Exames clínicos, laboratoriais e ocupacionais, medicina e segurança do trabalho para pessoas e empresas em Campina Grande – PB.">
+  <meta name="theme-color" content="#136a77">
+  <link rel="icon" type="image/png" href="img/logo-a3.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Ícones (sprite SVG) ===== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.02c-.24.68-1.43 1.32-1.97 1.37-.5.05-.97.23-3.27-.68-2.77-1.09-4.52-3.92-4.66-4.1-.13-.18-1.11-1.48-1.11-2.83 0-1.34.71-2 .96-2.28.25-.27.54-.34.72-.34h.52c.17 0 .39-.06.61.47.24.56.79 1.92.86 2.06.07.14.11.3.02.48-.09.18-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.71 1.17 1.52 1.9 1.05.93 1.93 1.22 2.2 1.36.27.14.43.11.59-.07.16-.18.68-.79.86-1.07.18-.27.36-.23.61-.14.25.09 1.58.75 1.85.88.27.14.45.2.52.32.07.11.07.66-.17 1.33Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6.5L4.6 18.2A1.8 1.8 0 0 0 6.1 21h11.8a1.8 1.8 0 0 0 1.5-2.8L14 9.5V3"/><path d="M7.5 15h9"/></g></symbol>
+    <symbol id="i-pulse" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 12h4l2.5-6 4 12 2.5-6H21"/></symbol>
+    <symbol id="i-steth" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3v5a5 5 0 0 0 10 0V3"/><path d="M10 13v2a5 5 0 0 0 10 0v-1"/><circle cx="20" cy="11" r="2"/></g></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></g></symbol>
+    <symbol id="i-helmet" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17h18v2H3z"/><path d="M5 17v-3a7 7 0 0 1 14 0v3"/><path d="M10 7.3V5h4v2.3"/></g></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 8.5a4.75 4.75 0 0 1-.5 9.5z"/><path d="m9.5 13.5 2 2 3.5-3.5"/></g></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20Z"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></g></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14a6.5 6.5 0 0 1 3.5 6"/></g></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12Z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></g></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 3h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 5.1 5.1l1.4-2.3L19 13.5V17a2 2 0 0 1-2 2A15 15 0 0 1 3 5a2 2 0 0 1 2-2Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6 8.5-6"/></g></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.3 7.5 9.5 4.3-1.2 7.5-4.9 7.5-9.5V6z"/><path d="m9 12 2 2 4-4"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  </svg>
+
+  <!-- ===== Header ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="header__logo" aria-label="A3 Medicina Hospitalar e Ocupacional – início">
+        <img src="img/logo-a3.png" alt="A3 Medicina Hospitalar e Ocupacional" width="638" height="235">
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Menu principal">
+        <ul class="nav__list">
+          <li><a href="#sobre" class="nav__link">Sobre</a></li>
+          <li><a href="#exames" class="nav__link">Exames</a></li>
+          <li><a href="#seguranca" class="nav__link">Segurança do trabalho</a></li>
+          <li><a href="#diferenciais" class="nav__link">Por que a A3</a></li>
+          <li><a href="#contato" class="nav__link">Contato</a></li>
+        </ul>
+        <a href="https://wa.me/5583987973271?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20exame." target="_blank" rel="noopener" class="btn btn--primary btn--sm nav__cta">
+          <svg class="icon"><use href="#i-whatsapp"/></svg> Agendar exame
+        </a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+  <div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
+
+  <main>
+
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="inicio">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <h1 class="hero__title">Saúde e segurança para <span class="hl">pessoas e empresas.</span></h1>
+          <p class="hero__text">Exames, medicina e segurança do trabalho reunidos em um só lugar, em Campina Grande.</p>
+          <div class="hero__actions">
+            <a href="https://wa.me/5583987973271?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20exame." target="_blank" rel="noopener" class="btn btn--primary">
+              <svg class="icon"><use href="#i-whatsapp"/></svg> Agendar exame
+            </a>
+            <a href="https://wa.me/5583987973271?text=Ol%C3%A1!%20Gostaria%20de%20conhecer%20as%20solu%C3%A7%C3%B5es%20para%20empresas." target="_blank" rel="noopener" class="btn btn--outline">
+              Soluções para empresas <svg class="icon"><use href="#i-arrow"/></svg>
+            </a>
+          </div>
+          <ul class="hero__tags">
+            <li><svg class="icon"><use href="#i-check"/></svg> Exames clínicos</li>
+            <li><svg class="icon"><use href="#i-check"/></svg> Ocupacionais</li>
+            <li><svg class="icon"><use href="#i-check"/></svg> Segurança do trabalho</li>
+          </ul>
+        </div>
+
+        <div class="hero__media reveal">
+          <div class="hero__img">
+            <img src="img/hero.jpg" alt="Médica aferindo a pressão de um paciente em consultório" width="1600" height="1067">
+          </div>
+          <div class="hero__badge">
+            <span class="hero__badge-icon"><svg class="icon"><use href="#i-clock"/></svg></span>
+            <div>
+              <strong>Seg. a sex.</strong>
+              <span>08h às 17h</span>
+            </div>
+          </div>
+          <div class="hero__badge hero__badge--alt">
+            <span class="hero__badge-icon"><svg class="icon"><use href="#i-shield"/></svg></span>
+            <div>
+              <strong>Atendimento</strong>
+              <span>humanizado</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Cuidado completo / Soluções ===== -->
+    <section class="section solutions">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="section__title">Nossas soluções</h2>
+          <p class="section__lead">Nosso compromisso é facilitar o acesso aos serviços de saúde, oferecendo atendimento atencioso e soluções que contribuem para a prevenção, o bem-estar e a segurança dos trabalhadores.</p>
+        </div>
+
+        <ul class="solutions__grid">
+          <li class="solution reveal"><span class="solution__icon"><svg class="icon"><use href="#i-flask"/></svg></span>Exames clínicos e laboratoriais</li>
+          <li class="solution reveal"><span class="solution__icon"><svg class="icon"><use href="#i-pulse"/></svg></span>Exames ocupacionais e complementares</li>
+          <li class="solution reveal"><span class="solution__icon"><svg class="icon"><use href="#i-steth"/></svg></span>Medicina e segurança do trabalho</li>
+          <li class="solution reveal"><span class="solution__icon"><svg class="icon"><use href="#i-doc"/></svg></span>Laudos e programas ocupacionais</li>
+          <li class="solution reveal"><span class="solution__icon"><svg class="icon"><use href="#i-helmet"/></svg></span>Treinamentos de Normas Regulamentadoras</li>
+          <li class="solution reveal"><span class="solution__icon"><svg class="icon"><use href="#i-cloud"/></svg></span>Suporte relacionado ao eSocial SST</li>
+        </ul>
+
+        <div class="cta-strip reveal">
+          <p>Sua empresa merece esse cuidado.</p>
+          <a href="https://wa.me/5583987973271?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="btn btn--light">
+            <svg class="icon"><use href="#i-whatsapp"/></svg> Solicitar orçamento
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Sobre ===== -->
+    <section class="section about" id="sobre">
+      <div class="container about__grid">
+        <div class="about__gallery reveal">
+          <figure class="about__photo about__photo--main">
+            <img src="img/clinica-sala.jpg" alt="Recepção da A3 com o logotipo na parede" loading="lazy" width="900" height="1200">
+          </figure>
+          <figure class="about__photo">
+            <img src="img/clinica-logo.jpg" alt="Logotipo da A3 em destaque na clínica" loading="lazy" width="1200" height="900">
+          </figure>
+          <figure class="about__photo">
+            <img src="img/clinica-detalhe.jpg" alt="Detalhe da decoração com a palavra Saúde" loading="lazy" width="1200" height="900">
+          </figure>
+        </div>
+
+        <div class="about__content reveal">
+          <h2 class="section__title">Cuidar da saúde é a nossa prioridade.</h2>
+          <p>A A3 Medicina Hospitalar e Ocupacional oferece soluções em saúde clínica e ocupacional para pessoas e empresas, com foco na qualidade do atendimento, na praticidade e no bem-estar de cada cliente.</p>
+          <p>Nosso compromisso é facilitar o acesso aos serviços de saúde, promovendo a prevenção, o cuidado e a construção de ambientes de trabalho mais seguros e saudáveis.</p>
+          <p>Atuamos com responsabilidade, ética e dedicação, buscando oferecer um atendimento humanizado e soluções que atendam às necessidades de cada cliente.</p>
+          <ul class="about__values">
+            <li><svg class="icon"><use href="#i-check"/></svg> Responsabilidade</li>
+            <li><svg class="icon"><use href="#i-check"/></svg> Ética</li>
+            <li><svg class="icon"><use href="#i-check"/></svg> Dedicação</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Exames e serviços ===== -->
+    <section class="section exams" id="exames">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="section__title">Encontre os serviços que você precisa</h2>
+          <p class="section__lead">A A3 oferece uma variedade de exames e serviços voltados à avaliação da saúde, à prevenção e ao atendimento das necessidades clínicas e ocupacionais de pessoas e empresas.</p>
+        </div>
+
+        <div class="cards cards--4">
+          <article class="card reveal">
+            <div class="card__media">
+              <img src="img/exames-laboratoriais.jpg" alt="Profissional de saúde realizando coleta de sangue" loading="lazy" width="800" height="560">
+              <span class="card__chip"><svg class="icon"><use href="#i-flask"/></svg></span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Exames clínicos e laboratoriais</h3>
+              <p>Realizamos exames como hemograma, glicemia, colesterol, vitaminas, entre outros, contribuindo para o acompanhamento da saúde e auxiliando na prevenção e identificação de possíveis alterações.</p>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__media">
+              <img src="img/exames-complementares.jpg" alt="Fonoaudióloga realizando exame de audiometria" loading="lazy" width="800" height="560">
+              <span class="card__chip"><svg class="icon"><use href="#i-pulse"/></svg></span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Exames complementares</h3>
+              <p>Oferecemos exames como audiometria, acuidade visual, eletrocardiograma, eletroencefalograma, espirometria, entre outros, contribuindo para uma avaliação mais completa da saúde e atendendo às necessidades clínicas e ocupacionais de cada cliente.</p>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__media">
+              <img src="img/exames-ocupacionais.jpg" alt="Profissional de saúde aferindo a pressão arterial de um trabalhador" loading="lazy" width="800" height="560">
+              <span class="card__chip"><svg class="icon"><use href="#i-steth"/></svg></span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Exames ocupacionais</h3>
+              <p>Realizamos exames admissionais, periódicos, de retorno ao trabalho, de mudança de risco ocupacional e demissionais, conforme as exigências legais aplicáveis, contribuindo para o acompanhamento da saúde dos colaboradores e a promoção de ambientes de trabalho mais seguros.</p>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__media">
+              <img src="img/exame-toxicologico.jpg" alt="Tubo de ensaio com amostra em laboratório" loading="lazy" width="800" height="560">
+              <span class="card__chip"><svg class="icon"><use href="#i-shield"/></svg></span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Exame toxicológico</h3>
+              <p>Oferecemos exames toxicológicos para atender às necessidades de pessoas e empresas, com foco na segurança, na confiabilidade dos resultados e no cumprimento dos requisitos legais aplicáveis. Um serviço realizado com responsabilidade e compromisso com a saúde e a segurança no ambiente de trabalho.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="section__actions reveal">
+          <a href="https://wa.me/5583987973271?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20exame." target="_blank" rel="noopener" class="btn btn--primary">
+            <svg class="icon"><use href="#i-whatsapp"/></svg> Agendar exame
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Segurança do trabalho ===== -->
+    <section class="section safety" id="seguranca">
+      <div class="container">
+        <div class="safety__intro">
+          <div class="safety__text reveal">
+            <h2 class="section__title">Mais segurança para sua equipe. Mais tranquilidade para sua empresa.</h2>
+            <p>A A3 oferece soluções em saúde e segurança do trabalho para empresas que buscam cuidar de seus colaboradores, prevenir riscos ocupacionais e atender às exigências legais aplicáveis às suas atividades.</p>
+          </div>
+          <figure class="safety__img reveal">
+            <img src="img/seguranca.jpg" alt="Trabalhador usando capacete e colete de segurança" loading="lazy" width="1200" height="1400">
+          </figure>
+        </div>
+
+        <h3 class="safety__subtitle reveal">Nossos serviços incluem</h3>
+
+        <div class="cards cards--5">
+          <article class="card card--dark reveal">
+            <div class="card__media"><img src="img/pcmso-pgr.jpg" alt="Médica registrando informações durante consulta" loading="lazy" width="800" height="560"></div>
+            <div class="card__body">
+              <h4 class="card__title">PCMSO e PGR</h4>
+              <p>Programas voltados ao acompanhamento da saúde ocupacional e ao gerenciamento de riscos.</p>
+            </div>
+          </article>
+          <article class="card card--dark reveal">
+            <div class="card__media"><img src="img/ltcat-laudos.jpg" alt="Técnicos de segurança avaliando o ambiente de trabalho" loading="lazy" width="800" height="560"></div>
+            <div class="card__body">
+              <h4 class="card__title">LTCAT e laudos técnicos</h4>
+              <p>Documentos para avaliação e caracterização das condições ambientais de trabalho, conforme a finalidade aplicável.</p>
+            </div>
+          </article>
+          <article class="card card--dark reveal">
+            <div class="card__media"><img src="img/treinamentos-nr.jpg" alt="Instrutor ministrando treinamento para equipe" loading="lazy" width="800" height="560"></div>
+            <div class="card__body">
+              <h4 class="card__title">Treinamentos em NRs</h4>
+              <p>Capacitações relacionadas às normas regulamentadoras, incluindo NR-01, NR-33 e NR-35.</p>
+            </div>
+          </article>
+          <article class="card card--dark reveal">
+            <div class="card__media"><img src="img/esocial-sst.jpg" alt="Notebook e estetoscópio sobre a mesa" loading="lazy" width="800" height="560"></div>
+            <div class="card__body">
+              <h4 class="card__title">eSocial SST</h4>
+              <p>Suporte aos processos relacionados às informações de saúde e segurança do trabalho.</p>
+            </div>
+          </article>
+          <article class="card card--dark reveal">
+            <div class="card__media"><img src="img/atendimento-in-loco.jpg" alt="Equipe de trabalhadores com equipamentos de proteção" loading="lazy" width="800" height="560"></div>
+            <div class="card__body">
+              <h4 class="card__title">Atendimento in loco</h4>
+              <p>Serviços realizados diretamente na empresa, conforme disponibilidade e necessidade.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="safety__closing reveal">
+          <p>Cada empresa possui desafios e necessidades específicas. Por isso, a A3 busca oferecer soluções adequadas à realidade de cada negócio, com responsabilidade, praticidade e compromisso com a saúde dos trabalhadores e a segurança do ambiente profissional.</p>
+          <p class="safety__highlight">Conte com a A3 para cuidar da saúde da sua equipe e contribuir para um ambiente de trabalho mais seguro.</p>
+          <a href="https://wa.me/5583987973271?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20empresarial." target="_blank" rel="noopener" class="btn btn--light">
+            <svg class="icon"><use href="#i-whatsapp"/></svg> Solicitar orçamento empresarial
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Por que escolher ===== -->
+    <section class="section why" id="diferenciais">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="section__title">Por que escolher a A3?</h2>
+          <p class="section__lead">A A3 trabalha para tornar o acesso aos serviços de saúde mais prático, oferecendo atendimento atencioso e soluções voltadas às necessidades de cada pessoa e empresa.</p>
+        </div>
+
+        <ol class="why__grid">
+          <li class="why__item reveal">
+            <span class="why__icon"><svg class="icon"><use href="#i-heart"/></svg></span>
+            <h3>Atendimento humanizado</h3>
+            <p>Atenção e cuidado em cada etapa do atendimento.</p>
+          </li>
+          <li class="why__item reveal">
+            <span class="why__icon"><svg class="icon"><use href="#i-layers"/></svg></span>
+            <h3>Soluções integradas</h3>
+            <p>Exames, medicina ocupacional e serviços de segurança do trabalho em um só lugar, conforme a disponibilidade da A3.</p>
+          </li>
+          <li class="why__item reveal">
+            <span class="why__icon"><svg class="icon"><use href="#i-users"/></svg></span>
+            <h3>Atendimento a pessoas e empresas</h3>
+            <p>Serviços direcionados às necessidades individuais e às demandas do ambiente corporativo.</p>
+          </li>
+          <li class="why__item reveal">
+            <span class="why__icon"><svg class="icon"><use href="#i-chat"/></svg></span>
+            <h3>Facilidade no atendimento</h3>
+            <p>Entre em contato pelo WhatsApp para consultar exames, serviços, disponibilidade e agendamentos.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Contato ===== -->
+    <section class="section contact" id="contato">
+      <div class="container contact__grid">
+        <div class="contact__info reveal">
+          <h2 class="section__title">Estamos prontos para atender você!</h2>
+          <p class="section__lead">Precisa agendar um exame ou encontrar soluções em saúde e segurança do trabalho para sua empresa? Entre em contato com a A3 e conheça nossos serviços.</p>
+
+          <ul class="contact__list">
+            <li>
+              <span class="contact__icon"><svg class="icon"><use href="#i-phone"/></svg></span>
+              <div><small>Telefone / WhatsApp</small><a href="https://wa.me/5583987973271" target="_blank" rel="noopener">(83) 9 8797-3271</a></div>
+            </li>
+            <li>
+              <span class="contact__icon"><svg class="icon"><use href="#i-pin"/></svg></span>
+              <div><small>Endereço</small><span>Rua do Sol, 350, sala 101, Santa Rosa, Campina Grande – PB</span></div>
+            </li>
+            <li>
+              <span class="contact__icon"><svg class="icon"><use href="#i-clock"/></svg></span>
+              <div><small>Horário de atendimento</small><span>Segunda a sexta, das 08h às 17h</span></div>
+            </li>
+            <li>
+              <span class="contact__icon"><svg class="icon"><use href="#i-mail"/></svg></span>
+              <div><small>E-mail</small><a href="mailto:a3ocupacional2022@outlook.com">a3ocupacional2022@outlook.com</a></div>
+            </li>
+          </ul>
+
+          <div class="contact__actions">
+            <a href="https://wa.me/5583987973271?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" class="btn btn--primary">
+              <svg class="icon"><use href="#i-whatsapp"/></svg> Falar pelo WhatsApp
+            </a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Rua+do+Sol%2C+350%2C+Santa+Rosa%2C+Campina+Grande+-+PB" target="_blank" rel="noopener" class="btn btn--outline">
+              <svg class="icon"><use href="#i-pin"/></svg> Como chegar
+            </a>
+          </div>
+        </div>
+
+        <div class="contact__map reveal">
+          <iframe title="Mapa – A3 Medicina Hospitalar e Ocupacional" src="https://www.google.com/maps?q=Rua+do+Sol,+350,+Santa+Rosa,+Campina+Grande+-+PB&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="img/logo-a3-branco.png" alt="A3 Medicina Hospitalar e Ocupacional" width="638" height="235" loading="lazy">
+        <p>Saúde, prevenção e segurança para pessoas e empresas.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Rodapé">
+        <h4>Navegação</h4>
+        <a href="#sobre">Sobre a A3</a>
+        <a href="#exames">Exames e serviços</a>
+        <a href="#seguranca">Segurança do trabalho</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <div class="footer__contact">
+        <h4>Contato</h4>
+        <a href="https://wa.me/5583987973271" target="_blank" rel="noopener">(83) 9 8797-3271</a>
+        <a href="mailto:a3ocupacional2022@outlook.com">a3ocupacional2022@outlook.com</a>
+        <span>Rua do Sol, 350, sala 101 – Santa Rosa, Campina Grande – PB</span>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year">2026</span> A3 Medicina Hospitalar e Ocupacional. Todos os direitos reservados.</span>
+      <span>Imagens ilustrativas: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></span>
+    </div>
+  </footer>
+
+  <!-- ===== WhatsApp flutuante ===== -->
+  <a href="https://wa.me/5583987973271?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" class="wa-float" aria-label="Falar pelo WhatsApp">
+    <svg class="icon"><use href="#i-whatsapp"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
