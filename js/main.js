@@ -11,19 +11,35 @@
   var toggle = document.getElementById('menuToggle');
   var links = document.querySelectorAll('.nav__link');
 
-  /* ---------- Header com sombra ao rolar ---------- */
+  /* ---------- Header com sombra ao rolar / transparente sobre o hero ---------- */
+  var hero = document.querySelector('.hero');
+
   function onScroll() {
-    header.classList.toggle('is-scrolled', window.scrollY > 10);
+    var y = window.scrollY;
+    header.classList.toggle('is-scrolled', y > 10);
+    if (hero) {
+      header.classList.toggle('is-over', y < hero.offsetHeight - header.offsetHeight);
+      // botão flutuante do WhatsApp só aparece depois de passar boa parte do hero
+      document.documentElement.classList.toggle('on-hero', y < hero.offsetHeight * 0.6);
+    }
   }
+  window.addEventListener('resize', onScroll);
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
   /* ---------- Menu mobile ---------- */
   var backdrop = document.getElementById('navBackdrop');
 
+  var closeTimer;
+
   function setMenu(open) {
+    if (!open && !nav.classList.contains('is-open')) return;
     nav.classList.toggle('is-open', open);
+    clearTimeout(closeTimer);
     header.classList.toggle('menu-open', open);
+    header.classList.toggle('menu-closing', !open);
+    // logo e ícone só voltam ao branco quando o painel já passou por eles
+    if (!open) closeTimer = setTimeout(function () { header.classList.remove('menu-closing'); }, 540);
     document.documentElement.classList.toggle('menu-open', open);
     if (backdrop) backdrop.classList.toggle('is-visible', open);
     toggle.setAttribute('aria-expanded', String(open));
@@ -77,7 +93,11 @@
   }
 
   /* ---------- Link ativo no menu ---------- */
-  var sections = Array.prototype.map.call(links, function (link) {
+  // só links de âncora da própria página (nas páginas internas os links apontam para a home)
+  links = Array.prototype.filter.call(links, function (link) {
+    return /^#[\w-]+$/.test(link.getAttribute('href'));
+  });
+  var sections = links.map(function (link) {
     return document.querySelector(link.getAttribute('href'));
   }).filter(Boolean);
 
